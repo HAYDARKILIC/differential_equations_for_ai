@@ -1,0 +1,11 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+jupyterlab>=4.0
+
+# Part II onward (automatic differentiation and differentiable solvers)
+jax>=0.4.20
+jaxlib>=0.4.20
+diffrax>=0.5.0
+equinox>=0.11.0
+optax>=0.1.7
